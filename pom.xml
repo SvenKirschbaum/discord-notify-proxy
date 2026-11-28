@@ -13,8 +13,8 @@
 	<version>0.0.1-SNAPSHOT</version>
 	<properties>
 		<java.version>25</java.version>
-        <native-build-tools-plugin.version>1.1.19</native-build-tools-plugin.version>
-		<paketo.builder-noble-java-tiny.image>paketobuildpacks/builder-noble-java-tiny:0.0.221@sha256:215b5e04992bfe0e50b447dcf51f555343a0ac33bb71dcf3815130a5da0ee1eb</paketo.builder-noble-java-tiny.image>
+        <native-build-tools-plugin.version>1.1.20</native-build-tools-plugin.version>
+		<paketo.builder-noble-java-tiny.image>paketobuildpacks/builder-noble-java-tiny:0.0.226@sha256:0aea8dfd4d3f454a1b080f8e27dae41a8aba762c914e7d5a0eeec7f9c5641fdf</paketo.builder-noble-java-tiny.image>
 	</properties>
 	<dependencies>
 		<dependency>
